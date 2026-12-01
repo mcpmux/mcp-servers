@@ -1,0 +1,52 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.arteontools-mcp-http",
+  "name": "Arteon Tools",
+  "alias": "arteon",
+  "description": "Free hosted MCP server with eight read-only tools: convert about 1,200 units, count words and characters, score readability, check WCAG contrast, convert color formats and Roman numerals, and search the Arteon tool catalog. No account or API key.",
+  "logo": "https://arteontools.com/icon-512x512.png",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity",
+    "developer-tools"
+  ],
+  "tags": [
+    "unit-conversion",
+    "word-count",
+    "readability",
+    "wcag",
+    "contrast",
+    "color",
+    "roman-numerals"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://arteontools.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "none",
+    "instructions": "No authentication. The server is free and public."
+  },
+  "contributor": {
+    "name": "Arteon",
+    "github": "OskarWiktor",
+    "url": "https://arteontools.com"
+  },
+  "links": {
+    "repository": "https://github.com/OskarWiktor/arteontools",
+    "homepage": "https://arteontools.com",
+    "documentation": "https://arteontools.com/ai-assistants"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": true
+  }
+}
