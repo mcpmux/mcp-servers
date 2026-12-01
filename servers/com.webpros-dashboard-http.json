@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.webpros-dashboard-http",
+  "name": "WebPros Dashboard (Remote)",
+  "alias": "webpros-dashboard",
+  "description": "Manage servers, domains, and resources connected to your WebPros Dashboard account. Provides tools for Plesk, cPanel, and WHM management through the hosted remote MCP server. Authenticates with a scoped MCP key.",
+  "logo": "https://dashboard.webpros.com/dashboard-favicon.png",
+  "schema_version": "2.1",
+  "categories": [
+    "cloud",
+    "developer-tools"
+  ],
+  "tags": [
+    "webpros",
+    "plesk",
+    "cpanel",
+    "whm",
+    "hosting",
+    "server-management",
+    "domains",
+    "remote"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://mcp.webpros.com/api/mcp",
+    "headers": {
+      "Authorization": "Bearer ${input:WEBPROS_MCP_KEY}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "WEBPROS_MCP_KEY",
+          "label": "WebPros Dashboard MCP Key",
+          "description": "Scoped MCP key generated from your WebPros Dashboard profile. Grants the AI assistant access to the servers and resources in your Dashboard account.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "obtain": {
+            "url": "https://docs.dashboard.webpros.com/docs/mcp/create-and-manage-mcp-keys/",
+            "instructions": "1. Sign in at https://dashboard.webpros.com and open Account Menu > MCP.\n2. Click + Add > Create MCP Key and enter a name.\n3. Select Server Access, choose only the server and end-user account the assistant needs, and use Read Only unless write access is required.\n4. Click Create and copy the key, which is shown only once.",
+            "button_label": "Create MCP Key"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Create an MCP key in WebPros Dashboard under Account Menu > MCP. Scope Server Access to the required server and end-user account; use Read Only unless writes are needed. The key is sent as a Bearer token."
+  },
+  "contributor": {
+    "name": "Leo Araya S",
+    "github": "leoarayas",
+    "url": "https://agenciaingenium.cl"
+  },
+  "links": {
+    "homepage": "https://www.webpros.com",
+    "documentation": "https://docs.dashboard.webpros.com/docs/mcp/connect-to-the-mcp-server/"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
