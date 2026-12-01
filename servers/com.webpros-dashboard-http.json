@@ -36,8 +36,8 @@
           "required": true,
           "secret": true,
           "obtain": {
-            "url": "https://dashboard.webpros.com/profile/mcp",
-            "instructions": "1. Log in to your WebPros Dashboard at https://dashboard.webpros.com\n2. Navigate to Profile > API and MCP\n3. Click Create MCP Key\n4. Give the key a descriptive name\n5. Copy the generated key",
+            "url": "https://docs.dashboard.webpros.com/docs/mcp/create-and-manage-mcp-keys/",
+            "instructions": "1. Sign in at https://dashboard.webpros.com and open Account Menu > MCP.\n2. Click + Add > Create MCP Key and enter a name.\n3. Select Server Access, choose only the server and end-user account the assistant needs, and use Read Only unless write access is required.\n4. Click Create and copy the key, which is shown only once.",
             "button_label": "Create MCP Key"
           }
         }
@@ -46,16 +46,16 @@
   },
   "auth": {
     "type": "api_key",
-    "instructions": "Create an MCP key at https://dashboard.webpros.com under Profile > API and MCP. The key is sent as a Bearer token."
+    "instructions": "Create an MCP key in WebPros Dashboard under Account Menu > MCP. Scope Server Access to the required server and end-user account; use Read Only unless writes are needed. The key is sent as a Bearer token."
   },
   "contributor": {
-    "name": "WebPros",
-    "github": "webpros",
-    "url": "https://www.webpros.com"
+    "name": "Leo Araya S",
+    "github": "leoarayas",
+    "url": "https://agenciaingenium.cl"
   },
   "links": {
     "homepage": "https://www.webpros.com",
-    "documentation": "https://docs.dashboard.webpros.com"
+    "documentation": "https://docs.dashboard.webpros.com/docs/mcp/connect-to-the-mcp-server/"
   },
   "platforms": [
     "all"
