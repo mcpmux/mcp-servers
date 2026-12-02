@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.widejoin-mcp-http",
+  "name": "Widejoin",
+  "alias": "widejoin",
+  "description": "Hosted WordPress MCP server. Agents edit posts, pages, page builder layouts (Elementor, Divi, Bricks, Beaver Builder and more), WooCommerce and SEO plugins (Yoast, Rank Math, AIOSEO) on a connected site, and every change is recorded so most can be undone.",
+  "logo": "https://widejoin.com/icon-512.png",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity",
+    "developer-tools"
+  ],
+  "tags": [
+    "wordpress",
+    "woocommerce",
+    "elementor",
+    "seo",
+    "cms",
+    "remote",
+    "streamable-http"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://widejoin.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to your Widejoin account in the browser and approve the app. Install the Widejoin plugin on your WordPress site and connect it to the account first: https://widejoin.com/docs/install/"
+  },
+  "contributor": {
+    "name": "Widejoin",
+    "github": "AdminDistroCode",
+    "url": "https://widejoin.com"
+  },
+  "links": {
+    "homepage": "https://widejoin.com",
+    "documentation": "https://widejoin.com/docs/connect/"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
