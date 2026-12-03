@@ -3,7 +3,7 @@
   "id": "org.socialmediascraper-node-local",
   "name": "SocialMediaScraper (local Node)",
   "alias": "socialmediascraper-node",
-  "description": "Discover a dated 197-operation social-data API catalog, inspect schemas and preview unsent requests locally through four MCP tools. Live data execution requires a user API key and prepaid balance and is disabled by default.",
+  "description": "Discover a dated 197-operation social-data API catalog, inspect schemas and preview unsent requests locally; live data execution requires a user API key and prepaid balance and is disabled by default.",
   "logo": "https://avatars.githubusercontent.com/u/359760646?v=4",
   "schema_version": "2.1",
   "categories": [
@@ -93,7 +93,7 @@
     "documentation": "https://socialmediascraper.org/docs/"
   },
   "platforms": [
-    "all"
+    "macos"
   ],
   "capabilities": {
     "tools": true,
