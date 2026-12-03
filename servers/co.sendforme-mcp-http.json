@@ -1,0 +1,48 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "co.sendforme-mcp-http",
+  "name": "SendForMe",
+  "alias": "sendforme",
+  "description": "Ask your agent to mail a letter: First-Class or Certified, printed and tracked.",
+  "logo": "https://sendforme.co/icon-512.png",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "sendforme",
+    "mail",
+    "letters",
+    "certified-mail",
+    "ai-agent",
+    "mcp",
+    "mcp-server"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://sendforme.co/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "OAuth 2.1 with dynamic client registration (guest connect, asks for nothing). Paid per letter from prepaid credit: $2.49 First-Class, $10.99 Certified, printing and postage included. No subscription."
+  },
+  "contributor": {
+    "name": "Great Work LLC",
+    "url": "https://sendforme.co"
+  },
+  "links": {
+    "homepage": "https://sendforme.co",
+    "documentation": "https://sendforme.co/docs"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": true
+  }
+}
