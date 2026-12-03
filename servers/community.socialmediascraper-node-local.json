@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/server-definition.schema.json",
-  "id": "org.socialmediascraper-node-local",
+  "id": "community.socialmediascraper-node-local",
   "name": "SocialMediaScraper (local Node)",
   "alias": "socialmediascraper-node",
   "description": "Discover a dated 197-operation social-data API catalog, inspect schemas and preview unsent requests locally; live data execution requires a user API key and prepaid balance and is disabled by default.",
