@@ -1,0 +1,105 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "community.socialmediascraper-node-local",
+  "name": "SocialMediaScraper (local Node)",
+  "alias": "socialmediascraper-node",
+  "description": "Discover a dated 197-operation social-data API catalog, inspect schemas and preview unsent requests locally; live data execution requires a user API key and prepaid balance and is disabled by default.",
+  "logo": "https://avatars.githubusercontent.com/u/359760646?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "developer-tools",
+    "documentation",
+    "search"
+  ],
+  "tags": [
+    "social-media",
+    "api",
+    "research",
+    "request-planning",
+    "offline-preview"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "node",
+    "args": [
+      "${input:MCP_CLI_PATH}"
+    ],
+    "env": {
+      "SOCIALMEDIASCRAPER_API_KEY": "${input:SOCIALMEDIASCRAPER_API_KEY}",
+      "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS": "${input:SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS}",
+      "SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD": "${input:SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "MCP_CLI_PATH",
+          "label": "Installed SocialMediaScraper CLI file",
+          "type": "file_path",
+          "required": true,
+          "secret": false,
+          "description": "Absolute path to the installed socialmediascraper-mcp/src/cli.js. Node >=20 must be on PATH (22.22.3 tested); this definition launches an existing install and does not install dependencies automatically.",
+          "obtain": {
+            "url": "https://github.com/aistudio12/socialmediascraper-mcp-node/releases/tag/v0.1.1",
+            "instructions": "1. Choose a writable installation directory.\n2. Install the public GitHub v0.1.1 development archive with: npm install --prefix <chosen-directory> --ignore-scripts --no-audit --no-fund https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz\n3. Select <chosen-directory>/node_modules/socialmediascraper-mcp/src/cli.js here.\n4. Expected archive SHA-256: 98d24faf67114de1596645e40f5808fe514c0acec27a0b8c410aa735439fcc0e.\n5. Leave paid execution disabled for local planning.",
+            "button_label": "Open installation release"
+          }
+        },
+        {
+          "id": "SOCIALMEDIASCRAPER_API_KEY",
+          "label": "API key (optional for offline tools)",
+          "type": "text",
+          "required": false,
+          "secret": true,
+          "description": "Leave blank for offline search, schema inspection and unsent previews. Required only for separately enabled paid data retrieval; credentials are sent only to the SocialMediaScraper API by the adapter.",
+          "obtain": {
+            "url": "https://socialmediascraper.org/docs/",
+            "instructions": "1. Follow the official documentation to obtain a key issued to your own account.\n2. Confirm current operation pricing and prepaid balance at https://socialmediascraper.org/pricing/.\n3. Paste the key only if you intend separately authorized live execution; leave it blank for offline planning.",
+            "button_label": "Open API documentation"
+          }
+        },
+        {
+          "id": "SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS",
+          "label": "Enable paid requests",
+          "type": "boolean",
+          "required": false,
+          "secret": false,
+          "default": "false",
+          "description": "Keep false for offline use. True allows explicitly confirmed live requests to consume prepaid balance; no model or data call is needed to connect and inspect tools."
+        },
+        {
+          "id": "SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD",
+          "label": "Estimated process budget (USD)",
+          "type": "number",
+          "required": false,
+          "secret": false,
+          "default": "0",
+          "description": "Keep 0 for offline planning. This is a conservative process-local snapshot estimate, not a current price quote, reserved balance or account billing cap."
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "optional_api_key",
+    "instructions": "No provider key is needed for offline discovery/inspection/preview; live execution needs your own key, prepaid balance, explicit enablement and per-request confirmation. Check https://socialmediascraper.org/pricing/; the 197-operation snapshot is dated 2026-11-23.2."
+  },
+  "contributor": {
+    "name": "shisan12323",
+    "github": "shisan12323",
+    "url": "https://github.com/shisan12323"
+  },
+  "links": {
+    "repository": "https://github.com/aistudio12/socialmediascraper-mcp-node",
+    "homepage": "https://socialmediascraper.org/",
+    "documentation": "https://socialmediascraper.org/docs/"
+  },
+  "platforms": [
+    "macos"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  },
+  "changelog_url": "https://github.com/aistudio12/socialmediascraper-mcp-node/releases"
+}
