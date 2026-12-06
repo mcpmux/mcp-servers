@@ -22,7 +22,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "cloudgpu-mcp"
+      "cloudgpu-mcp@0.16.10"
     ],
     "env": {
       "CLOUDGPU_API_KEY": "${input:CLOUDGPU_API_KEY}"
