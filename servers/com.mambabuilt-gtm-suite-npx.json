@@ -22,7 +22,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@mambalabsdev/mcp-gtm-suite"
+      "@mambalabsdev/mcp-gtm-suite@1.14.16"
     ],
     "env": {
       "APIFY_TOKEN": "${input:APIFY_TOKEN}"
