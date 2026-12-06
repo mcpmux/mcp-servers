@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/server-definition.schema.json",
-  "id": "community.xagi-lab-melra",
+  "id": "community.xagi-lab-melra-npx",
   "name": "MELRA",
   "alias": "melra",
   "description": "Local MCP runtime that checks each tool call, asks before risky changes, verifies results, and pauses uncertain writes for reconciliation.",
@@ -28,7 +28,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@melra/cli@alpha",
+      "@melra/cli@0.4.0-alpha.3",
       "serve"
     ],
     "env": {
