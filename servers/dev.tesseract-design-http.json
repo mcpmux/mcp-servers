@@ -3,7 +3,7 @@
   "id": "dev.tesseract-design-http",
   "name": "Tesseract Decks & Designs",
   "alias": "tesseract-design",
-  "description": "Turn what your assistant writes into slide decks, diagrams, charts and designs, kept as private pages in your Tesseract account, through Tesseract's official hosted remote MCP server. Calls no AI model and is free. Authenticates via OAuth in your browser, no local setup or API key required.",
+  "description": "Turn what your assistant writes into slide decks, diagrams, charts and designs, kept as private pages in your Tesseract account, through Tesseract's hosted remote MCP server. Calls no AI model and is free. Authenticates via OAuth in your browser, no local setup or API key required.",
   "logo": "https://tesseract.dev/favicon.png",
   "schema_version": "2.1",
   "categories": [
