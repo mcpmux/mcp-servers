@@ -4,7 +4,7 @@
   "name": "Oath Wallet Knowledge",
   "alias": "aperture-wallet-knowledge",
   "description": "Read-only Oath Wallet documentation covering product features, supported networks, help, security guidance, download information and articles without wallet access, signing or transactions.",
-  "logo": "https://raw.githubusercontent.com/devdasx/oath-wallet/main/Website/public/assets/press/2026-10/oath-app-icon.png",
+  "logo": "https://raw.githubusercontent.com/OathWallet/oath-wallet/main/Website/public/assets/press/2026-10/oath-app-icon.png",
   "schema_version": "2.1",
   "categories": [
     "documentation",
@@ -31,11 +31,11 @@
   },
   "contributor": {
     "name": "Oath Wallet",
-    "github": "devdasx",
+    "github": "OathWallet",
     "url": "https://oathwallet.org"
   },
   "links": {
-    "repository": "https://github.com/devdasx/oath-wallet",
+    "repository": "https://github.com/OathWallet/oath-wallet",
     "homepage": "https://oathwallet.org",
     "documentation": "https://oathwallet.org/llms.txt"
   },
