@@ -3,12 +3,13 @@
   "id": "ch.datenkraft-apple-productivity-mcp-npx",
   "name": "Apple Productivity MCP (npx)",
   "alias": "apple-productivity",
-  "description": "Use Apple Mail, Calendar, and Reminders from AI assistants through a free, local macOS MCP server.",
+  "description": "Local macOS MCP server for Apple Mail, Calendar, Reminders, Notes, Contacts, Messages, iWork, Safari, Music, Photos and files, with optional allowlisted Shortcuts.",
   "logo": "https://avatars.githubusercontent.com/u/106869358?v=4",
   "schema_version": "2.1",
   "categories": [
     "productivity",
-    "communication"
+    "communication",
+    "file-system"
   ],
   "tags": [
     "apple",
@@ -16,8 +17,9 @@
     "mail",
     "calendar",
     "reminders",
-    "local",
-    "stdio"
+    "iwork",
+    "files",
+    "shortcuts"
   ],
   "transport": {
     "type": "stdio",
@@ -27,12 +29,55 @@
       "@gambadio/apple-productivity-mcp@latest"
     ],
     "metadata": {
-      "inputs": []
+      "inputs": [
+        {
+          "id": "APPLE_MCP_ENABLED_GROUPS",
+          "label": "Enabled Groups",
+          "type": "text",
+          "required": false,
+          "secret": false,
+          "placeholder": "mail,calendar,reminders",
+          "description": "Comma-separated groups to enable. Blank enables all."
+        },
+        {
+          "id": "APPLE_MCP_READ_ONLY",
+          "label": "Read-Only Mode",
+          "type": "boolean",
+          "required": false,
+          "secret": false,
+          "default": "false",
+          "description": "When true, only read-only tools are registered."
+        },
+        {
+          "id": "APPLE_MCP_FILE_ROOTS",
+          "label": "Allowed File Roots",
+          "type": "text",
+          "required": false,
+          "secret": false,
+          "placeholder": "[\"/Users/you/Documents\"]",
+          "description": "JSON array of absolute directories for file tools. Blank disables them."
+        },
+        {
+          "id": "APPLE_MCP_SHORTCUTS",
+          "label": "Allowed Shortcuts",
+          "type": "text",
+          "required": false,
+          "secret": false,
+          "placeholder": "[\"Prepare daily note\"]",
+          "description": "JSON array of Shortcut names allowed to run. Blank disables running Shortcuts."
+        }
+      ]
+    },
+    "env": {
+      "APPLE_MCP_ENABLED_GROUPS": "${input:APPLE_MCP_ENABLED_GROUPS}",
+      "APPLE_MCP_READ_ONLY": "${input:APPLE_MCP_READ_ONLY}",
+      "APPLE_MCP_FILE_ROOTS": "${input:APPLE_MCP_FILE_ROOTS}",
+      "APPLE_MCP_SHORTCUTS": "${input:APPLE_MCP_SHORTCUTS}"
     }
   },
   "auth": {
     "type": "none",
-    "instructions": "No account, API key, or cloud service is required. Grant the launching MCP client access to Mail, Calendar, and Reminders in macOS Automation settings when prompted."
+    "instructions": "Runs locally on macOS with Node.js 20+; no server account or API key is required. Install and configure the Apple apps you want to use, and grant the launching MCP client/process macOS Automation permission when prompted. Generic file tools need configured file roots; running Shortcuts requires an explicit allowlist (see documentation)."
   },
   "contributor": {
     "name": "Ricardo Kupper",
