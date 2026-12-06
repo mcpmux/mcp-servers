@@ -3,7 +3,7 @@
   "id": "rent.lexio-mcp-http",
   "name": "Lexio",
   "alias": "lexio",
-  "description": "Read-only access to a Lexio vehicle rental account (availability, rentals, customers, fleet, maintenance and pricing) through Lexio's hosted MCP endpoint.",
+  "description": "Access a Lexio vehicle rental account (availability, rentals, customers, fleet, maintenance, and pricing, plus opt-in quote/rental/maintenance writes) through Lexio's hosted MCP endpoint.",
   "logo": "https://lexio.rent/icon.png",
   "schema_version": "2.1",
   "categories": [
@@ -25,7 +25,7 @@
   },
   "auth": {
     "type": "oauth",
-    "instructions": "Connect via OAuth when prompted: sign in to Lexio as the owner of the organization, choose the organization and authorize the read scopes. Requires a Lexio plan that includes the API (Business)."
+    "instructions": "Connect via OAuth when prompted: sign in to Lexio as the organization owner, choose the organization, and authorize the requested read (or opt-in write) scopes. Requires a Business plan with API access."
   },
   "contributor": {
     "name": "Lexio",
@@ -34,7 +34,7 @@
   },
   "links": {
     "homepage": "https://lexio.rent/mcp",
-    "documentation": "https://docs.lexio.rent/mcp"
+    "documentation": "https://docs.lexio.rent/mcp.md"
   },
   "platforms": [
     "all"
@@ -43,6 +43,6 @@
     "tools": true,
     "resources": false,
     "prompts": false,
-    "read_only_mode": true
+    "read_only_mode": false
   }
 }
