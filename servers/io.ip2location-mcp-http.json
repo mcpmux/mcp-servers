@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "io.ip2location-mcp-http",
+  "name": "IP2Location.io (Hosted)",
+  "alias": "ip2location-hosted",
+  "description": "Look up IP geolocation, ASN and network details for IPv4 and IPv6 addresses through the hosted IP2Location.io MCP endpoint. Proxy, VPN and threat fields depend on your API plan.",
+  "logo": "https://raw.githubusercontent.com/ip2location/mcp-ip2location-io/main/icon.png",
+  "schema_version": "2.1",
+  "categories": [
+    "developer-tools",
+    "security"
+  ],
+  "tags": [
+    "ip-geolocation",
+    "asn",
+    "ip-lookup",
+    "proxy-detection",
+    "network"
+  ],
+  "transport": {
+    "type": "http",
+    "metadata": {
+      "inputs": [
+        {
+          "id": "IP2LOCATION_API_KEY",
+          "label": "IP2Location.io API key",
+          "description": "Required to connect to the hosted server. A free key is available. Available fields depend on your plan.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "obtain": {
+            "url": "https://www.ip2location.io/sign-up",
+            "instructions": "1. Sign up for a free IP2Location.io account or sign in.\n2. Copy your API key from the dashboard.",
+            "button_label": "Get API key"
+          }
+        }
+      ]
+    },
+    "url": "https://mcp.ip2location.io/",
+    "headers": {
+      "X-API-Key": "${input:IP2LOCATION_API_KEY}"
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Enter your IP2Location.io API key to connect over HTTPS."
+  },
+  "contributor": {
+    "name": "IP2Location.io",
+    "github": "ip2location",
+    "url": "https://www.ip2location.io"
+  },
+  "links": {
+    "repository": "https://github.com/ip2location/mcp-ip2location-io",
+    "homepage": "https://www.ip2location.io",
+    "documentation": "https://github.com/ip2location/mcp-ip2location-io#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": true
+  },
+  "changelog_url": "https://github.com/ip2location/mcp-ip2location-io/releases"
+}
