@@ -20,7 +20,7 @@
   ],
   "transport": {
     "type": "http",
-    "url": "https://mcp.equibles.com/mcp",
+    "url": "https://mcp.equibles.com/mcp?auth=oauth",
     "metadata": {
       "inputs": []
     }
@@ -44,7 +44,7 @@
   ],
   "capabilities": {
     "tools": true,
-    "resources": false,
+    "resources": true,
     "prompts": false,
     "read_only_mode": false
   }
