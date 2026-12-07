@@ -3,7 +3,7 @@
   "id": "community.openany",
   "name": "OpenAny",
   "alias": "openany",
-  "description": "The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models. Browse free; pay per call.",
+  "description": "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions.",
   "logo": "https://openany.si/apple-touch-icon.png",
   "schema_version": "2.1",
   "categories": [
@@ -13,13 +13,13 @@
   "tags": [
     "openany",
     "api",
-    "marketplace",
+    "gateway",
     "ai-models",
     "remote"
   ],
   "transport": {
     "type": "http",
-    "url": "https://mcp.openany.si",
+    "url": "https://mcp.openany.si/",
     "headers": {
       "Authorization": "Bearer ${input:OPENANY_API_KEY}"
     },
