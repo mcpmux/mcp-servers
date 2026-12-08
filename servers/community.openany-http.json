@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/server-definition.schema.json",
-  "id": "community.openany",
+  "id": "community.openany-http",
   "name": "OpenAny",
   "alias": "openany",
-  "description": "The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs, one key, pay per use, no subscriptions.",
+  "description": "The B2A Gateway: give your agent AI models, data APIs and tools to get real work done. One key, pay per use, no subscriptions.",
   "logo": "https://openany.si/apple-touch-icon.png",
   "schema_version": "2.1",
   "categories": [
@@ -33,7 +33,7 @@
           "required": false,
           "secret": true,
           "obtain": {
-            "url": "https://openany.si",
+            "url": "https://openany.si/dashboard?page=api-keys",
             "instructions": "Browsing, search and price checks are free. Only run_api needs a Bearer key. Get an API key at openany.si."
           }
         }
@@ -59,8 +59,8 @@
   ],
   "capabilities": {
     "tools": true,
-    "resources": false,
-    "prompts": false,
+    "resources": true,
+    "prompts": true,
     "read_only_mode": false
   }
 }
