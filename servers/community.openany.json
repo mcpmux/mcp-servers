@@ -50,9 +50,9 @@
     "url": "https://openany.si"
   },
   "links": {
-    "repository": "https://github.com/openanysi/openany-mcp",
+    "repository": "https://github.com/siopenany/openany-mcp",
     "homepage": "https://openany.si",
-    "documentation": "https://github.com/openanysi/openany-mcp"
+    "documentation": "https://github.com/siopenany/openany-mcp"
   },
   "platforms": [
     "all"
