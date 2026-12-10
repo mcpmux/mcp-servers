@@ -1,0 +1,53 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "co.logbrew-mcp-http",
+  "name": "LogBrew",
+  "alias": "logbrew",
+  "description": "Read errors, logs, traces, and product analytics from LogBrew, and resolve, assign, or prioritize issues through LogBrew's hosted MCP server.",
+  "logo": "https://avatars.githubusercontent.com/u/281012029?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "monitoring",
+    "developer-tools"
+  ],
+  "tags": [
+    "logbrew",
+    "errors",
+    "logs",
+    "tracing",
+    "analytics",
+    "monitoring",
+    "debugging",
+    "observability"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://logbrew.co/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to LogBrew in the browser and choose the projects the agent can read. Tick the write scope only if the agent may change issues."
+  },
+  "contributor": {
+    "name": "LogBrew",
+    "github": "LogBrewCo",
+    "url": "https://logbrew.co"
+  },
+  "links": {
+    "repository": "https://github.com/LogBrewCo/mcp",
+    "homepage": "https://logbrew.co",
+    "documentation": "https://docs.logbrew.co/guides/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
