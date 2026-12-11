@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.roamseo-mcp-http",
+  "name": "RoamSEO",
+  "alias": "roamseo",
+  "description": "Hosted SEO data for agents: look up keyword volume and difficulty, inspect live Google results, list backlinks for a domain, track rankings daily, audit a site and read Search Console data.",
+  "logo": "https://avatars.githubusercontent.com/u/359080359?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "search"
+  ],
+  "tags": [
+    "roamseo",
+    "seo",
+    "keyword-research",
+    "backlinks",
+    "rank-tracking",
+    "site-audit",
+    "search-console"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://app.roamseo.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to RoamSEO in the browser OAuth flow. A free account works; data calls use the usage included in a paid plan or prepaid credits."
+  },
+  "contributor": {
+    "name": "RoamSEO",
+    "github": "roamseo",
+    "url": "https://roamseo.com"
+  },
+  "links": {
+    "repository": "https://github.com/roamseo/roamseo-mcp",
+    "homepage": "https://roamseo.com",
+    "documentation": "https://roamseo.com/docs/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
