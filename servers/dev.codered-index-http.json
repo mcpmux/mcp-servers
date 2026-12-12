@@ -1,0 +1,66 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "dev.codered-index-http",
+  "name": "Codered Index",
+  "alias": "codered-index",
+  "description": "Score any public site for how well AI crawlers and AI answers can read and cite it. Returns a score out of 100, a grade, a rank and 11 named checks for one domain; ranks domains in a category; compares 2 to 10 domains check by check; and lists score changes since a date. Hosted and stateless, read-only, with an optional free key that needs no account.",
+  "schema_version": "2.1",
+  "categories": [
+    "ai-ml"
+  ],
+  "tags": [
+    "ai",
+    "seo",
+    "llms-txt",
+    "ai-crawlers",
+    "website-audit",
+    "read-only"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://codered-index-mcp.codered-engine.workers.dev/mcp",
+    "headers": {
+      "X-Codered-Key": "${input:X_CODERED_KEY}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "X_CODERED_KEY",
+          "label": "Codered free key",
+          "description": "Optional. Without a key index_score answers with the free sample, marked sample: true. A free key takes 100 calls a day and 20 bulk pulls a day, reset at 00:00 UTC.",
+          "type": "text",
+          "required": false,
+          "secret": true,
+          "obtain": {
+            "url": "https://data.codered-engine.workers.dev/v1/keys",
+            "instructions": "1. POST an empty body to https://data.codered-engine.workers.dev/v1/keys\n2. Copy the key from the answer; it is shown once\n3. Paste it here",
+            "button_label": "Get a free key"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "optional_api_key",
+    "instructions": "Works without a key: index_score returns the free sample, marked sample: true. Add a free key in the X-Codered-Key header for all four tools. The key comes from an empty POST to https://data.codered-engine.workers.dev/v1/keys, needs no email and no account, and is shown once."
+  },
+  "contributor": {
+    "name": "CodeRed Engine",
+    "github": "codered-dot",
+    "url": "https://codered-index-mcp.codered-engine.workers.dev/"
+  },
+  "links": {
+    "repository": "https://github.com/codered-dot/income-engine",
+    "homepage": "https://codered-index-mcp.codered-engine.workers.dev/",
+    "documentation": "https://codered-index-mcp.codered-engine.workers.dev/.well-known/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": true
+  }
+}
