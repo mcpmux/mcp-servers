@@ -1,0 +1,35 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "net.klarr-mcp-http",
+  "name": "Klarr (Hosted)",
+  "alias": "klarr-hosted",
+  "description": "Manage an independent restaurant from an AI assistant: bookings, customers, menus, opening hours and review replies. Requires a Klarr account; sign in through OAuth.",
+  "schema_version": "2.1",
+  "categories": ["productivity"],
+  "tags": ["restaurant", "bookings", "small-business", "reviews"],
+  "transport": {
+    "type": "http",
+    "url": "https://www.klarr.net/mcp"
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in with your Klarr account (email, Google or Apple) and click Authorize."
+  },
+  "contributor": {
+    "name": "Klarr",
+    "github": "Theci4x",
+    "url": "https://www.klarr.net/en"
+  },
+  "links": {
+    "repository": "https://github.com/Theci4x/klarr-mcp",
+    "homepage": "https://www.klarr.net/en",
+    "documentation": "https://www.klarr.net/aide/en/connecteur-ia"
+  },
+  "platforms": ["all"],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
