@@ -1,0 +1,39 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.lead-scorer-mcp-http",
+  "name": "Lead Scorer MCP",
+  "alias": "lead-scorer",
+  "description": "Use one B2B workspace to monitor market conversations, schedule approved LinkedIn content, qualify prospects, prepare outreach, and track opportunities through closing.",
+  "logo": "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/main/plugins/lead-scorer-outreach/assets/logo.png",
+  "schema_version": "2.1",
+  "categories": ["productivity", "communication"],
+  "tags": ["crm", "marketing", "sales", "linkedin", "market-monitoring", "lead-scoring"],
+  "transport": {
+    "type": "http",
+    "url": "https://mcp.lead-scorer.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to your Lead Scorer workspace with OAuth in your browser."
+  },
+  "contributor": {
+    "name": "NYMPHAR.AI",
+    "github": "nymphar-ai",
+    "url": "https://lead-scorer.com"
+  },
+  "links": {
+    "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "homepage": "https://lead-scorer.com/mcp-server",
+    "documentation": "https://lead-scorer.com/docs/mcp"
+  },
+  "changelog_url": "https://github.com/nymphar-ai/lead-scorer-plugin/commits/main/",
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
