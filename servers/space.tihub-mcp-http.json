@@ -1,0 +1,50 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "space.tihub-mcp-http",
+  "name": "TiHub",
+  "alias": "tihub",
+  "description": "Cloud and data cost estimates on public list prices: Databricks, Snowflake, Redshift, Glue and AWS.",
+  "logo": "https://tihub.space/logo.svg",
+  "schema_version": "2.1",
+  "categories": [
+    "cloud"
+  ],
+  "tags": [
+    "finops",
+    "cloud-costs",
+    "databricks",
+    "snowflake",
+    "redshift",
+    "aws"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://mcp.tihub.space/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "none",
+    "instructions": "No key, account or sign-in needed."
+  },
+  "contributor": {
+    "name": "TiHub",
+    "github": "ximmit",
+    "url": "https://tihub.space"
+  },
+  "links": {
+    "repository": "https://github.com/ximmit/tihub-mcp",
+    "homepage": "https://mcp.tihub.space/",
+    "documentation": "https://mcp.tihub.space/"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
