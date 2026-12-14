@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.eventtia-mcp-http",
+  "name": "Eventtia",
+  "alias": "eventtia",
+  "description": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia through its official hosted MCP server (51 tools).",
+  "logo": "https://raw.githubusercontent.com/Eventtia/connect-mcp-server/main/logo.svg",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "eventtia",
+    "events",
+    "event-management",
+    "registrations",
+    "attendees",
+    "check-in",
+    "agenda"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://connect-mcp.eventtia.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Connect via OAuth 2.1 (dynamic client registration, scope api_access) in your browser when prompted by your MCP client. Grants access to the events in your Eventtia account."
+  },
+  "contributor": {
+    "name": "Eventtia",
+    "github": "Eventtia",
+    "url": "https://www.eventtia.com"
+  },
+  "links": {
+    "repository": "https://github.com/Eventtia/connect-mcp-server",
+    "homepage": "https://www.eventtia.com",
+    "documentation": "https://www.eventtia.com/mcp-server/"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
