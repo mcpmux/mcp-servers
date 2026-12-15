@@ -1,0 +1,52 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.fairvalue-calculator-http",
+  "name": "Fair Value Calculator",
+  "alias": "fair-value",
+  "description": "Fair value and quality for 40,000+ stocks: check one stock, screen, or check your whole portfolio.",
+  "logo": "https://raw.githubusercontent.com/petz00711/fair-value-calculator-mcp/main/assets/logo-400.png",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity",
+    "ai-ml"
+  ],
+  "tags": [
+    "finance",
+    "stocks",
+    "fair-value",
+    "valuation",
+    "screening",
+    "portfolio",
+    "watchlist"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://www.fairvalue-calculator.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Authorizes with OAuth 2.1 (dynamic client registration) in your browser. A free account is enough."
+  },
+  "contributor": {
+    "name": "Fair Value Calculator",
+    "github": "petz00711",
+    "url": "https://www.fairvalue-calculator.com"
+  },
+  "links": {
+    "repository": "https://github.com/petz00711/fair-value-calculator-mcp",
+    "homepage": "https://www.fairvalue-calculator.com/mcp",
+    "documentation": "https://github.com/petz00711/fair-value-calculator-mcp#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "prompts": true,
+    "resources": true,
+    "read_only_mode": false
+  }
+}
