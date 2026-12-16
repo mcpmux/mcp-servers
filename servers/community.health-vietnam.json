@@ -1,0 +1,51 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "community.health-vietnam",
+  "name": "Health Vietnam",
+  "alias": "health-vietnam",
+  "description": "Zero-auth read-only medical reference and clinical calculator MCP server. Search evidence-based guides in 8 languages, explore a 2-level medical knowledge graph, and run 37 stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure).",
+  "logo": "https://avatars.githubusercontent.com/u/361448558?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "search",
+    "documentation",
+    "ai-ml"
+  ],
+  "tags": [
+    "healthcare",
+    "medical",
+    "clinical-calculators",
+    "nutrition",
+    "multilingual",
+    "read-only"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://healthvietnam.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contributor": {
+    "name": "Health Vietnam",
+    "github": "healthvietnam",
+    "url": "https://healthvietnam.com"
+  },
+  "links": {
+    "repository": "https://github.com/healthvietnam/healthvietnam.com",
+    "homepage": "https://healthvietnam.com/en/tools",
+    "documentation": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": true
+  }
+}
