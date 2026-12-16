@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.mambabuilt-company-identity-resolver-npx",
+  "name": "Company Identity Resolver MCP (npx)",
+  "alias": "mamba-company-identity-resolver",
+  "description": "Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON. Runs a Mamba Labs actor on Apify.",
+  "logo": "https://avatars.githubusercontent.com/u/289610954?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "search"
+  ],
+  "tags": [
+    "company",
+    "identity",
+    "resolver",
+    "apify",
+    "mamba-labs"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mambalabsdev/mcp-company-identity-resolver@1.2.3"
+    ],
+    "env": {
+      "APIFY_TOKEN": "${input:APIFY_TOKEN}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "APIFY_TOKEN",
+          "label": "Apify API Token",
+          "description": "Apify API token. Each tool call runs a Mamba Labs actor on your Apify account.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "placeholder": "apify_api_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "obtain": {
+            "url": "https://console.apify.com/account/integrations",
+            "instructions": "1. Sign in to the Apify Console\n2. Open Settings, then API & Integrations\n3. Copy your personal API token",
+            "button_label": "Get API Token"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Get an Apify API token at https://console.apify.com/account/integrations"
+  },
+  "contributor": {
+    "name": "Mamba Labs",
+    "github": "mambalabsdev",
+    "url": "https://mambabuilt.com"
+  },
+  "links": {
+    "repository": "https://github.com/mambalabsdev/mcp-company-identity-resolver",
+    "homepage": "https://mambabuilt.com/servers/company-identity-resolver",
+    "documentation": "https://github.com/mambalabsdev/mcp-company-identity-resolver#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
