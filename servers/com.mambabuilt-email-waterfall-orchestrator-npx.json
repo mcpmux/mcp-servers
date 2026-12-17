@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.mambabuilt-email-waterfall-orchestrator-npx",
+  "name": "Email Waterfall Orchestrator MCP (npx)",
+  "alias": "mamba-email-waterfall-orchestrator",
+  "description": "Give it contacts and your own provider API keys and it finds a work email for each, verifies it, and returns real per-provider spend attribution as flat Clay-ready JSON. Runs a Mamba Labs actor on Apify.",
+  "logo": "https://avatars.githubusercontent.com/u/289610954?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "email",
+    "waterfall",
+    "orchestrator",
+    "apify",
+    "mamba-labs"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mambalabsdev/mcp-email-waterfall-orchestrator@1.2.5"
+    ],
+    "env": {
+      "APIFY_TOKEN": "${input:APIFY_TOKEN}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "APIFY_TOKEN",
+          "label": "Apify API Token",
+          "description": "Apify API token. Each tool call runs a Mamba Labs actor on your Apify account.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "placeholder": "apify_api_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "obtain": {
+            "url": "https://console.apify.com/account/integrations",
+            "instructions": "1. Sign in to the Apify Console\n2. Open Settings, then API & Integrations\n3. Copy your personal API token",
+            "button_label": "Get API Token"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Get an Apify API token at https://console.apify.com/account/integrations"
+  },
+  "contributor": {
+    "name": "Mamba Labs",
+    "github": "mambalabsdev",
+    "url": "https://mambabuilt.com"
+  },
+  "links": {
+    "repository": "https://github.com/mambalabsdev/mcp-email-waterfall-orchestrator",
+    "homepage": "https://mambabuilt.com/servers/email-waterfall-orchestrator",
+    "documentation": "https://github.com/mambalabsdev/mcp-email-waterfall-orchestrator#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
