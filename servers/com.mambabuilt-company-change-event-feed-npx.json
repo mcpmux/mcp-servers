@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.mambabuilt-company-change-event-feed-npx",
+  "name": "Company Change-Event Feed MCP (npx)",
+  "alias": "mamba-company-change-event-feed",
+  "description": "Monitor a company domain for changes across hiring, tech stack, funding, firmographics, and social since the last run, returned as flat Clay-ready JSON change events. Runs a Mamba Labs actor on Apify.",
+  "logo": "https://avatars.githubusercontent.com/u/289610954?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "company",
+    "change",
+    "event",
+    "apify",
+    "mamba-labs"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mambalabsdev/mcp-company-change-event-feed@1.4.4"
+    ],
+    "env": {
+      "APIFY_TOKEN": "${input:APIFY_TOKEN}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "APIFY_TOKEN",
+          "label": "Apify API Token",
+          "description": "Apify API token. Each tool call runs a Mamba Labs actor on your Apify account.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "placeholder": "apify_api_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "obtain": {
+            "url": "https://console.apify.com/account/integrations",
+            "instructions": "1. Sign in to the Apify Console\n2. Open Settings, then API & Integrations\n3. Copy your personal API token",
+            "button_label": "Get API Token"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Get an Apify API token at https://console.apify.com/account/integrations"
+  },
+  "contributor": {
+    "name": "Mamba Labs",
+    "github": "mambalabsdev",
+    "url": "https://mambabuilt.com"
+  },
+  "links": {
+    "repository": "https://github.com/mambalabsdev/mcp-company-change-event-feed",
+    "homepage": "https://mambabuilt.com/servers/company-change-event-feed",
+    "documentation": "https://github.com/mambalabsdev/mcp-company-change-event-feed#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
