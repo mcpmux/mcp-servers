@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.mambabuilt-gtm-tech-stack-signal-scraper-npx",
+  "name": "GTM Tech Stack Signal Enrichment MCP (npx)",
+  "alias": "mamba-gtm-tech-stack-signal-scraper",
+  "description": "Detects CRM, sequencer, and marketing automation tools from a company's public website via Apify. Clay-ready output. Runs a Mamba Labs actor on Apify.",
+  "logo": "https://avatars.githubusercontent.com/u/289610954?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "gtm",
+    "tech",
+    "stack",
+    "apify",
+    "mamba-labs"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@mambalabsdev/mcp-gtm-tech-stack-signal-scraper@1.5.3"
+    ],
+    "env": {
+      "APIFY_TOKEN": "${input:APIFY_TOKEN}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "APIFY_TOKEN",
+          "label": "Apify API Token",
+          "description": "Apify API token. Each tool call runs a Mamba Labs actor on your Apify account.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "placeholder": "apify_api_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "obtain": {
+            "url": "https://console.apify.com/account/integrations",
+            "instructions": "1. Sign in to the Apify Console\n2. Open Settings, then API & Integrations\n3. Copy your personal API token",
+            "button_label": "Get API Token"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Get an Apify API token at https://console.apify.com/account/integrations"
+  },
+  "contributor": {
+    "name": "Mamba Labs",
+    "github": "mambalabsdev",
+    "url": "https://mambabuilt.com"
+  },
+  "links": {
+    "repository": "https://github.com/mambalabsdev/mcp-gtm-tech-stack-signal-scraper",
+    "homepage": "https://mambabuilt.com/servers/gtm-tech-stack-signal-scraper",
+    "documentation": "https://github.com/mambalabsdev/mcp-gtm-tech-stack-signal-scraper#readme"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
