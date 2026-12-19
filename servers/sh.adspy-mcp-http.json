@@ -1,0 +1,49 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "sh.adspy-mcp-http",
+  "name": "Adspy",
+  "alias": "adspy",
+  "description": "Hosted MCP server for researching brands' public Meta and Google ads, with the available AI analysis of each ad, and their organic TikTok and YouTube posts, from Claude, ChatGPT, Claude Code, Codex or another MCP client.",
+  "logo": "https://www.adspy.sh/icon1.png",
+  "schema_version": "2.1",
+  "categories": [
+    "search",
+    "productivity"
+  ],
+  "tags": [
+    "advertising",
+    "ad-research",
+    "meta-ads",
+    "google-ads",
+    "tiktok",
+    "youtube",
+    "remote",
+    "streamable-http"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://www.adspy.sh/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to Adspy in the browser (OAuth 2.1) and approve the connection. An Adspy plan is needed: Starter $19, Pro $39 or Scale $99 a month, with a 3-day free trial (card required). Setup: https://www.adspy.sh/connect"
+  },
+  "contributor": {
+    "name": "Gaultier DACUNTO",
+    "github": "gaultier-1337",
+    "url": "https://www.adspy.sh"
+  },
+  "links": {
+    "homepage": "https://www.adspy.sh",
+    "documentation": "https://www.adspy.sh/connect"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true
+  }
+}
