@@ -22,7 +22,7 @@
   ],
   "transport": {
     "type": "http",
-    "url": "https://logbrew.co/mcp",
+    "url": "https://logbrew.co/mcp?auth=required",
     "metadata": {
       "inputs": []
     }
