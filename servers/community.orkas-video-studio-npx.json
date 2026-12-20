@@ -1,0 +1,53 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "community.orkas-video-studio-npx",
+  "name": "OrkasVideoStudio (npx)",
+  "alias": "orkas-video-studio",
+  "description": "Local video editing for coding agents through a stdio server that trims footage, adds captions, and renders MP4 files.",
+  "logo": "https://avatars.githubusercontent.com/u/217779447?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "design",
+    "developer-tools"
+  ],
+  "tags": [
+    "video-editing",
+    "captions",
+    "ffmpeg",
+    "coding-agents"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "--yes",
+      "--package=@orkas-ai/video-studio@2026.12.10",
+      "ovs-mcp"
+    ],
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "none",
+    "instructions": "Local editing needs Node.js 22 or later and ffmpeg and ffprobe on PATH. Optional media generation uses your own provider keys."
+  },
+  "contributor": {
+    "name": "BlueSkyID666",
+    "github": "BlueSkyID666"
+  },
+  "links": {
+    "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+    "documentation": "https://github.com/Orkas-AI/Orkas-VideoStudio#install"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  },
+  "changelog_url": "https://github.com/Orkas-AI/Orkas-VideoStudio/releases"
+}
