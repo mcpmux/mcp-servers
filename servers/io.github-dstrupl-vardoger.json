@@ -3,7 +3,7 @@
   "id": "io.github-dstrupl-vardoger",
   "name": "vardoger",
   "alias": "vardoger",
-  "description": "Personalize AI coding assistants by analyzing local conversation history. Reads JSONL session logs from Cursor, Claude Code, Codex, Copilot CLI, Windsurf, Cline, and OpenClaw, extracts behavioral signals, and writes tailored rules files. Runs entirely on your machine.",
+  "description": "Personalize AI coding assistants from local conversation history. Reads supported local session stores, prepares reviewable analysis batches for the active host model, and writes tailored rules files without a Vardoger-operated backend.",
   "logo": "https://avatars.githubusercontent.com/u/4134230?v=4",
   "schema_version": "2.1",
   "categories": [
@@ -32,20 +32,15 @@
         {
           "id": "VARDOGER_MCP_PLATFORM",
           "label": "Host platform (optional)",
-          "description": "Override the platform identifier the MCP server defaults to. Leave blank (Auto-detect) to let vardoger pick based on the calling host.",
+          "description": "Choose the default platform for MCP tools when no platform is supplied. The default is Grok Build (formerly Cursor).",
           "type": "select",
           "required": false,
           "secret": false,
-          "default": "",
+          "default": "cursor",
           "options": [
             {
-              "value": "",
-              "label": "Auto-detect (default)",
-              "description": "Let vardoger pick based on the calling host."
-            },
-            {
               "value": "cursor",
-              "label": "Cursor"
+              "label": "Grok Build (formerly Cursor)"
             },
             {
               "value": "claude-code",
@@ -65,11 +60,27 @@
             },
             {
               "value": "windsurf",
-              "label": "Windsurf"
+              "label": "Legacy Windsurf / Cascade"
+            },
+            {
+              "value": "devin",
+              "label": "Devin Local"
             },
             {
               "value": "cline",
               "label": "Cline"
+            },
+            {
+              "value": "pi",
+              "label": "Pi"
+            },
+            {
+              "value": "vscode",
+              "label": "GitHub Copilot in VS Code"
+            },
+            {
+              "value": "opencode",
+              "label": "OpenCode"
             }
           ]
         }
