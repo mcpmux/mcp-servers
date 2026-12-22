@@ -1,0 +1,74 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.scrapingrabbit-mcp-npx",
+  "name": "ScrapingRabbit",
+  "alias": "scrapingrabbit",
+  "description": "Read public web data as JSON: YouTube transcripts and comments, TikTok, Instagram and X profiles, Amazon and Walmart products, Google Search, Maps and News, app stores and SEO data.",
+  "logo": "https://avatars.githubusercontent.com/u/365383078?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "search",
+    "developer-tools"
+  ],
+  "tags": [
+    "web-scraping",
+    "youtube-transcript",
+    "tiktok",
+    "instagram",
+    "amazon",
+    "google-search",
+    "seo"
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "scrapingrabbit-mcp"
+    ],
+    "env": {
+      "SCRAPINGRABBIT_API_KEY": "${input:SCRAPINGRABBIT_API_KEY}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "SCRAPINGRABBIT_API_KEY",
+          "label": "ScrapingRabbit API key",
+          "description": "New accounts get 1,000 free credits. Each call uses credits, and failed calls are not charged.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "obtain": {
+            "url": "https://scrapingrabbit.com/dashboard/keys",
+            "instructions": "1. Sign up or sign in at scrapingrabbit.com\n2. Open API keys in the dashboard\n3. Create a key and copy it",
+            "button_label": "Get API Key"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Create an API key at https://scrapingrabbit.com/dashboard/keys. Needs Node.js 18 or later."
+  },
+  "contributor": {
+    "name": "ScrapingRabbit",
+    "github": "scrapingrabbit",
+    "url": "https://scrapingrabbit.com"
+  },
+  "links": {
+    "repository": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+    "homepage": "https://scrapingrabbit.com",
+    "documentation": "https://scrapingrabbit.com/docs"
+  },
+  "platforms": [
+    "macos",
+    "linux"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": true
+  }
+}
