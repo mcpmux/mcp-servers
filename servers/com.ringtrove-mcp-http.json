@@ -1,0 +1,50 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.ringtrove-mcp-http",
+  "name": "Ringtrove",
+  "alias": "ringtrove",
+  "description": "Read missed calls, texts and voicemail, send and schedule texts, and place calls from the phone numbers in your own Twilio, Telnyx or other provider account.",
+  "logo": "https://www.ringtrove.com/icon-512.png",
+  "schema_version": "2.1",
+  "categories": [
+    "communication"
+  ],
+  "tags": [
+    "ringtrove",
+    "phone",
+    "sms",
+    "voicemail",
+    "twilio",
+    "telnyx"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://api.ringtrove.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in to Ringtrove in your browser and choose what the assistant may do. You need a Ringtrove account (the free plan works) with a number from your own phone provider, which bills calls and texts at its own rates."
+  },
+  "contributor": {
+    "name": "Ringtrove",
+    "github": "mawaisch78-spec",
+    "url": "https://www.ringtrove.com"
+  },
+  "links": {
+    "repository": "https://github.com/mawaisch78-spec/ringtrove-mcp",
+    "homepage": "https://www.ringtrove.com",
+    "documentation": "https://www.ringtrove.com/guides/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
