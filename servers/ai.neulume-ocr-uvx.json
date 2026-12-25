@@ -1,0 +1,56 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "ai.neulume-ocr-uvx",
+  "name": "NeuLume OCR (uvx)",
+  "alias": "neulume-ocr",
+  "description": "Extract burned-in subtitles from videos to SRT/WebVTT, search on-screen text by timestamp, and run batch OCR on up to 1,000 images with JSONL/XLSX export.",
+  "schema_version": "2.1",
+  "categories": ["ai-ml", "productivity"],
+  "tags": ["ocr", "video-ocr", "subtitles", "srt", "webvtt", "excel", "python", "uvx"],
+  "transport": {
+    "type": "stdio",
+    "command": "uvx",
+    "args": ["--python", "3.12", "neulume-ocr-mcp"],
+    "env": {
+      "NEULUME_API_KEY": "${input:NEULUME_API_KEY}"
+    },
+    "metadata": {
+      "inputs": [
+        {
+          "id": "NEULUME_API_KEY",
+          "label": "NeuLume API Key",
+          "description": "NeuLume OCR API key. Processing uses account credits; the server asks for approval before submitting jobs.",
+          "type": "text",
+          "required": true,
+          "secret": true,
+          "obtain": {
+            "url": "https://ocr.neulume.ai/en/keys/",
+            "instructions": "1. Sign in at ocr.neulume.ai with a verified email\n2. Open the API keys page\n3. Create a dedicated API key\n4. Copy the key",
+            "button_label": "Get API Key"
+          }
+        }
+      ]
+    }
+  },
+  "auth": {
+    "type": "api_key",
+    "instructions": "Create a NeuLume OCR API key at https://ocr.neulume.ai/en/keys/"
+  },
+  "contributor": {
+    "name": "NeuLume",
+    "github": "neulume",
+    "url": "https://ocr.neulume.ai/en/"
+  },
+  "links": {
+    "repository": "https://github.com/neulume/neulume-ocr-mcp",
+    "homepage": "https://ocr.neulume.ai/en/",
+    "documentation": "https://ocr.neulume.ai/en/mcp/"
+  },
+  "platforms": ["macos", "linux"],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
