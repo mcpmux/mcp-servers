@@ -1,0 +1,50 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "ai.overchat-mcp-http",
+  "name": "Overchat",
+  "alias": "overchat",
+  "description": "Generate and edit images and videos with 60 AI models through Overchat's hosted MCP server.",
+  "logo": "https://cdn.prod.website-files.com/673728fe79d73c09073776cb/67375314778c5748e79cfb70_Header%20Icon%20Container.png",
+  "schema_version": "2.1",
+  "categories": [
+    "ai-ml",
+    "design"
+  ],
+  "tags": [
+    "overchat",
+    "image-generation",
+    "video-generation",
+    "image-editing",
+    "video-editing",
+    "generative-ai"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://api.overchat.ai/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Connect via OAuth 2.1 in your browser with an Overchat account. Works on every plan, including Free; images and videos use Overchat credits."
+  },
+  "contributor": {
+    "name": "Overchat",
+    "github": "overchat-ai",
+    "url": "https://overchat.ai"
+  },
+  "links": {
+    "homepage": "https://overchat.ai",
+    "documentation": "https://overchat.ai/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
