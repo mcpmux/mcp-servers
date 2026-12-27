@@ -3,7 +3,7 @@
   "id": "ai.bowmark-mcp-http",
   "name": "Bowmark",
   "alias": "bowmark",
-  "description": "Search a library of typed, tested functions for live websites like LinkedIn, Amazon and YouTube, then run short scripts that call them and return structured results, through a hosted endpoint that needs a Bowmark API key (free to start). It can also act on third-party accounts: with your sign-in it saves site sessions (including from Chrome or a Bowmark cloud browser), stores secrets you give it such as passwords, API keys, TOTP seeds, recovery codes and cookies on Bowmark, and can lease a paid dedicated IP.",
+  "description": "Search a library of typed, tested functions for live websites like LinkedIn, Amazon and YouTube, then run short scripts that call them and return structured results, through a hosted endpoint that needs a Bowmark API key (free to start). It can also act on third-party accounts: with your sign-in it saves site sessions (including from Chrome or a Bowmark cloud browser), stores secrets you give it such as passwords, API keys, TOTP seeds, recovery codes and cookies on Bowmark.",
   "logo": "https://avatars.githubusercontent.com/u/287127998?v=4",
   "schema_version": "2.1",
   "categories": [
