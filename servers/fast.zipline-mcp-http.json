@@ -1,0 +1,49 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "fast.zipline-mcp-http",
+  "name": "Zipline",
+  "alias": "zipline",
+  "description": "List GitHub Actions runs on Zipline's hosted Linux runners, read job logs, rerun or cancel jobs, and check what they cost.",
+  "logo": "https://zipline.fast/icon-512.png",
+  "schema_version": "2.1",
+  "categories": [
+    "developer-tools"
+  ],
+  "tags": [
+    "github-actions",
+    "ci",
+    "runners",
+    "logs",
+    "remote",
+    "streamable-http"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://zipline.fast/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in with GitHub in the browser and approve the connection. A Zipline account is required; 12,000 vCPU-minutes a month are free without a card, then $0.001 per vCPU-minute."
+  },
+  "contributor": {
+    "name": "Zipline",
+    "github": "zipline-ci",
+    "url": "https://zipline.fast"
+  },
+  "links": {
+    "homepage": "https://zipline.fast",
+    "documentation": "https://zipline.fast/docs/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false,
+    "read_only_mode": false
+  }
+}
