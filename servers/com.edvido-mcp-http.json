@@ -1,0 +1,42 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "com.edvido-mcp-http",
+  "name": "Edvido MCP",
+  "alias": "edvido",
+  "description": "Search Edvido's directory for digital agencies by service, city and budget, compare agencies side by side, and create and send a project request to agencies.",
+  "schema_version": "2.1",
+  "categories": [
+    "search",
+    "productivity"
+  ],
+  "tags": [
+    "edvido",
+    "marketing",
+    "agencies",
+    "digital-marketing",
+    "search"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://mcp.edvido.com/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "none"
+  },
+  "contributor": {
+    "name": "Edvido",
+    "github": "Edvido",
+    "url": "https://www.edvido.com"
+  },
+  "links": {
+    "repository": "https://github.com/Edvido/edvido-mcp",
+    "homepage": "https://www.edvido.com/mcp",
+    "documentation": "https://github.com/Edvido/edvido-mcp#readme"
+  },
+  "capabilities": {
+    "tools": true
+  }
+}
