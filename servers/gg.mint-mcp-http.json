@@ -1,0 +1,53 @@
+{
+  "$schema": "../schemas/server-definition.schema.json",
+  "id": "gg.mint-mcp-http",
+  "name": "Mint",
+  "alias": "mint",
+  "description": "Search free CC0 3D models without an account, and make 3D models, worlds, materials and asset packs from text or images with paid Mint Credits.",
+  "logo": "https://avatars.githubusercontent.com/u/214175596?v=4",
+  "schema_version": "2.1",
+  "categories": [
+    "design",
+    "ai-ml"
+  ],
+  "tags": [
+    "3d",
+    "3d-models",
+    "glb",
+    "cc0",
+    "text-to-3d",
+    "image-to-3d",
+    "game-development",
+    "threejs"
+  ],
+  "transport": {
+    "type": "http",
+    "url": "https://mcp.mint.gg/mcp",
+    "metadata": {
+      "inputs": []
+    }
+  },
+  "auth": {
+    "type": "oauth",
+    "instructions": "Sign in with your Mint account in the browser when asked. Searching the free models needs no account. Generation spends paid Mint Credits from your account."
+  },
+  "contributor": {
+    "name": "Mint",
+    "github": "mintdotgg",
+    "url": "https://mint.gg"
+  },
+  "links": {
+    "repository": "https://github.com/mintdotgg/mint-agent-skills",
+    "homepage": "https://mint.gg",
+    "documentation": "https://docs.mint.gg/integrations/mcp"
+  },
+  "platforms": [
+    "all"
+  ],
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true,
+    "read_only_mode": false
+  }
+}
